@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    background-color: lightgray;
+}
+
+header {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 40px;
+    box-sizing: border-box;
+    position: fixed;
+}
+
+.header-logo {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.img-logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.header-logo span {
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: black
+}
+
+section {
+    padding: 50px 50px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.div-lien a,
+button {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: blueviolet;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#home {
+    padding: 100px;
+    text-align: center;
+}
+
+#accueil {
+    line-height: 2em;
+}
+
+
+
+.section-competence span {
+    padding: 10px;
+    background: lightgrey;
+    border-radius: 5px;
+    margin: 1%;
+}
+
+.section-competence {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.section-content-left img {
+    width: 500px;
+    height: 400px;
+    border-radius: 15px;
+
+}
+
+.section-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 3%;
+}
+
+.section hr {
+    width: 5%;
+    height: 3px;
+    background-color: blueviolet;
+    border-radius: 5px;
+}
+
+.form-section {
+    width: 50%;
+    background-color: white;
+    border-radius: 5px;
+    padding: 50px;
+    box-shadow: black 0 10px 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+input,
+textarea {
+    background-color: lightgray;
+    padding: 10px;
+    border-radius: 5px;
+    border-color: lightgray;
+}
+
+li a:hover {
+    color: blueviolet;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.app-screen {
+    background-image: url('chemin/vers/votre-image.jpg');
+    /* Gardez le reste du code */
+}
